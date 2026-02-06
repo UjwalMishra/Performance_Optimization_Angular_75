@@ -1,0 +1,12 @@
+<div class="cart-header">
+    <h2>Shopping Cart ({{ totalItems() }} items)</h2>
+    <p>Total Value: <strong>${{ totalPrice() | number:'1.2-2' }}</strong></p>
+    <button class="update-btn" (click)="updateRandomItem()">Update Random Item</button>
+</div>
+
+<div class="items-list">
+    <app-cart-item *ngFor="let item of items(); trackBy: trackById" [item]="item">
+    </app-cart-item>
+
+    <p *ngIf="items().length === 0">No items in cart</p>
+</div>
