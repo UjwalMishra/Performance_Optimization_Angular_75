@@ -35,15 +35,13 @@ export class CartComponent {
     return item.id;
   }
 
-  updateRandomItem() {
-    const randomId = Math.floor(Math.random() * 10000);
-
+  updateItem(id: number) {
     this.items.update(prev => prev.map(item =>
-      item.id === randomId
+      item.id === id
         ? { ...item, price: item.price + 10 }
         : item
     ));
 
-    console.log(`Updated item #${randomId + 1}`);
+    console.log(`Updated item #${id + 1}`);
   }
 }
