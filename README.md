@@ -9,7 +9,7 @@ This project focuses on handling massive datasets (10,000+ items) in Angular wit
 - **Grid UI**: Minimal, responsive 3-column grid layout with premium SCSS styling.
 
 ## 🛠 Tech Stack
-- Angular 19+
+- Angular
 - Signals API
 - SCSS (Grid, Transitions)
 - Functional Components
@@ -23,4 +23,8 @@ The project demonstrates **Granular Change Detection**. Instead of updating item
 
 This proves that even with 10,000 components, Angular only does work for the one component that actually changed!
 
-Made with ⚡ by Ujwal Mishra
+
+
+Video :- https://github.com/user-attachments/assets/ecd79a31-abe2-4d59-b90c-00030d5c0812
+
+
